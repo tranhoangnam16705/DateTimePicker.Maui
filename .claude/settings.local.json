@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"/e/Study/MAUI/DateTimePickerControl/DateTimePickerControl/Controls/DateRangePicker/Models\")",
+      "Bash(mkdir -p \"/e/Study/MAUI/DateTimePickerControl/DateTimePickerControl/Controls/DateRangePicker/Converters\")",
+      "Bash(mkdir -p \"/e/Study/MAUI/DateTimePickerControl/DateTimePickerControl/Controls/DateRangePicker/Popup\")",
+      "Bash(mkdir -p \"/e/Study/MAUI/DateTimePickerControl/DateTimePickerControl/Pages\")",
+      "Bash(mkdir -p \"/e/Study/MAUI/DateTimePickerControl/DateTimePickerControl/Resources/Styles\")",
+      "Bash(dotnet:*)",
+      "Bash(curl -s \"https://api.nuget.org/v3/registration5-gz-semver2/communitytoolkit.maui/14.1.0.json\")",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); deps=d.get\\('catalogEntry',{}\\).get\\('dependencyGroups',[]\\); [print\\(g.get\\('targetFramework',''\\),[\\(x['id'],x.get\\('range',''\\)\\) for x in g.get\\('dependencies',[]\\)]\\) for g in deps]\")",
+      "Bash(curl -s \"https://api.nuget.org/v3/registration5-semver2/communitytoolkit.maui/14.1.0.json\")",
+      "Bash(mkdir -p \"E:/Study/MAUI/DateTimePickerControl/DateTimePickerControl/Controls/GridDatePicker/Models\")",
+      "Bash(mkdir -p \"E:/Study/MAUI/DateTimePickerControl/DateTimePickerControl/Controls/HorizontalDatePicker/Models\")"
+    ]
+  }
+}

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="DateTimePickerControl.Pages.ExamplePage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:controls="clr-namespace:DateTimePickerControl.Controls.DateRangePicker"
+    xmlns:grid="clr-namespace:DateTimePickerControl.Controls.GridDatePicker"
+    xmlns:horiz="clr-namespace:DateTimePickerControl.Controls.HorizontalDatePicker"
+    Title="Date Picker Demo"
+    BackgroundColor="#F2F2F7">
+
+    <!--
+        No outer ScrollView — each section manages its own scroll if needed.
+        Grid layout: top bar (auto) | content (remaining space) | horiz picker (auto)
+    -->
+    <Grid
+        Padding="16"
+        RowDefinitions="Auto,Auto,*"
+        RowSpacing="12">
+
+        <!--  ── Row 0: Result + action buttons ─────────────────────────────────  -->
+        <VerticalStackLayout Grid.Row="0" Spacing="10">
+
+            <!--  DateRangePicker popup result  -->
+            <Frame
+                Padding="12"
+                BackgroundColor="White"
+                CornerRadius="12"
+                HasShadow="False">
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                    <VerticalStackLayout Grid.Column="0" Spacing="2">
+                        <Label
+                            FontSize="11"
+                            Text="Khoảng ngày"
+                            TextColor="#8A8A8E" />
+                        <Label
+                            x:Name="PopupResultLabel"
+                            FontAttributes="Bold"
+                            FontSize="13"
+                            Text="Chưa chọn"
+                            TextColor="#1C1C1E" />
+                    </VerticalStackLayout>
+                    <Button
+                        Grid.Column="1"
+                        Padding="10,0"
+                        BackgroundColor="#FF0000"
+                        Clicked="OnOpenPopupClicked"
+                        CornerRadius="8"
+                        FontSize="13"
+                        HeightRequest="36"
+                        Text="Chọn range"
+                        TextColor="White"
+                        VerticalOptions="Center" />
+                </Grid>
+            </Frame>
+
+            <!--  GridDatePicker result  -->
+            <Frame
+                Padding="12"
+                BackgroundColor="White"
+                CornerRadius="12"
+                HasShadow="False">
+                <VerticalStackLayout Spacing="2">
+                    <Label
+                        FontSize="11"
+                        Text="Ngày đã chọn (grid)"
+                        TextColor="#8A8A8E" />
+                    <Label
+                        x:Name="GridResultLabel"
+                        FontAttributes="Bold"
+                        FontSize="13"
+                        Text="—"
+                        TextColor="#1C1C1E" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+
+        <!--  ── Row 1: GridDatePicker (takes remaining vertical space) ──────────  -->
+        <Grid
+            Grid.Row="1"
+            Padding="0"
+            BackgroundColor="White"
+            VerticalOptions="Start">
+            <grid:GridDatePicker
+                x:Name="InlineGridPicker"
+                MaxDate="{Binding MaxDate}"
+                MinDate="{Binding MinDate}"
+                SelectedColor="#FF0000"
+                SelectedDate="{Binding GridSelectedDate}" />
+        </Grid>
+
+        <!--  ── Row 2: HorizontalDatePicker ─────────────────────────────────────  -->
+        <Grid
+            Grid.Row="2"
+            Padding="12,10"
+            BackgroundColor="White"
+            VerticalOptions="StartAndExpand">
+            <VerticalStackLayout Spacing="6">
+                <Label
+                    x:Name="HorizResultLabel"
+                    FontSize="12"
+                    Text="—"
+                    TextColor="#1C1C1E" />
+                <horiz:HorizontalDatePicker
+                    x:Name="HorizPicker"
+                    DaysAfter="365"
+                    DaysBefore="30"
+                    MaxDate="{Binding MaxDate}"
+                    MinDate="{Binding MinDate}"
+                    SelectedColor="#FF0000"
+                    SelectedDate="{Binding HorizSelectedDate}" />
+            </VerticalStackLayout>
+        </Grid>
+
+    </Grid>
+</ContentPage>

@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11626.88 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DateTimePickerControl", "DateTimePickerControl\DateTimePickerControl.csproj", "{BA1DB10F-7058-2BF8-B025-8C0FB78A92CD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BA1DB10F-7058-2BF8-B025-8C0FB78A92CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BA1DB10F-7058-2BF8-B025-8C0FB78A92CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BA1DB10F-7058-2BF8-B025-8C0FB78A92CD}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		{BA1DB10F-7058-2BF8-B025-8C0FB78A92CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BA1DB10F-7058-2BF8-B025-8C0FB78A92CD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {613D6A3C-E501-49B0-A97B-CB43C634637E}
+	EndGlobalSection
+EndGlobal
